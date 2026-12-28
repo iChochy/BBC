@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "BBC Learning English 点读系统",
+  "short_name": "BBC Learning English",
+  "description": "BBC Learning English 在线点读系统，支持课文朗读、单句点读、跟读模式、循环播放、中英对照与倍速播放。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "theme_color": "#f7f3ee",
+  "background_color": "#f7f3ee",
+  "categories": ["education", "music"],
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot/pc.png",
+      "sizes": "2890x1716",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "BBC Learning English 点读系统桌面端界面"
+    },
+    {
+      "src": "screenshot/mobile.png",
+      "sizes": "750x1336",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "BBC Learning English 点读系统移动端界面"
+    }
+  ]
+}

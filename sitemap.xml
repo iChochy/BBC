@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bbc.ichochy.com/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bbc.ichochy.com/screenshot/pc.png</image:loc>
+      <image:title>BBC Learning English 点读系统桌面端界面</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bbc.ichochy.com/screenshot/mobile.png</image:loc>
+      <image:title>BBC Learning English 点读系统移动端界面</image:title>
+    </image:image>
+  </url>
+</urlset>
