@@ -219,24 +219,23 @@ your-book/
 
 ---
 
-**Keep learning — progress comes with practice.**
+**Keep learning — progress comes with practice.**  
 **坚持学习，每一天都有进步。**
 
 ---
 
-## 推荐
-
+## 推荐  
 ### AI 聚合平台
-ZenMux —— [API 聚合平台](https://mleo.site/api)
-支持 Claude、OpenAI、Grok、Gemini、DeepSeek 等……
+#### 支持 Claude、OpenAI、Grok、Gemini、DeepSeek 等……
+ZenMux：[API 聚合平台](https://mleo.site/api)
 
 ### VPS
-Lightnode —— [1C2G-$7.71/Month](https://mleo.site/vps)
-泰国、印尼、菲律宾、马来西亚、亚太等……
+#### 泰国、印尼、菲律宾、马来西亚、亚太等……
+Lightnode：[1C2G-$7.71/Month](https://mleo.site/vps)
 
 ---
 
-**作者**：iChochy  
-**Blog**：https://ichochy.com
-**Email**：qim.dev@icloud.com
-**GitHub**：https://github.com/iChochy/USA
+**作者**：iChochy
+**Blog**：https://ichochy.com  
+**Email**：qim.dev@icloud.com  
+**GitHub**：https://github.com/iChochy/USA  
