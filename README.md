@@ -6,6 +6,9 @@
 
 **BBC Learning English** 在线听力播放器：课文朗读、单句点读、中英对照、多种循环模式，纯静态实现，浏览器打开即可使用。
 
+![bbc](screenshot/bbc.webp)
+
+
 在线体验：👉 **[https://bbc.ichochy.com](https://bbc.ichochy.com)**
 
 ---
@@ -36,9 +39,10 @@
 
 ## 📸 截图
 
-![PC 端](screenshot/pc.png)
 
-![移动端](screenshot/mobile.png)
+![PC](screenshot/pc.webp)
+
+![mobile](screenshot/mobile.webp)
 
 ---
 
