@@ -209,10 +209,10 @@ your-book/
 
 ![Sponsor](https://image.ichochy.com/sponsor.jpg)
 
-感谢每一位使用、关注、反馈和支持我的朋友。
+感谢每一位使用、关注、反馈和支持我的朋友。  
 每一个 **Star** 和鼓励，都是我继续坚持下去的动力 ❤️
 
-我是一个 80 后程序员，目前正在与白血病（CMML）抗争。
+我是一个 80 后程序员，目前正在与白血病（CMML）抗争。  
 继续维护项目、分享技术，希望这些内容能够持续帮助更多朋友。
 
 感谢您的认可与善意，祝您一切顺利！
@@ -226,16 +226,16 @@ your-book/
 
 ## 推荐  
 ### AI 聚合平台
-#### 支持 Claude、OpenAI、Grok、Gemini、DeepSeek 等……
-ZenMux：[API 聚合平台](https://mleo.site/api)
+ZenMux：[API 聚合平台](https://mleo.site/api)  
+支持 Claude、OpenAI、Grok、Gemini、DeepSeek 等……
 
 ### VPS
-#### 泰国、印尼、菲律宾、马来西亚、亚太等……
-Lightnode：[1C2G-$7.71/Month](https://mleo.site/vps)
+Lightnode：[1C2G-$7.71/Month](https://mleo.site/vps)  
+泰国、印尼、新加坡、菲律宾、马来西亚、亚太等……
 
 ---
 
-**作者**：iChochy
+**作者**：iChochy  
 **Blog**：https://ichochy.com  
 **Email**：qim.dev@icloud.com  
 **GitHub**：https://github.com/iChochy/USA  
