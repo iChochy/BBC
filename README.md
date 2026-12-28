@@ -1,7 +1,7 @@
 # BBC Learning English · 在线点读系统
 
-[![Stars](https://img.shields.io/github/stars/ichochy/usa.svg?style=social)](https://github.com/ichochy/usa/stargazers)
-[![License](https://img.shields.io/github/license/ichochy/usa)](https://github.com/ichochy/usa/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/ichochy/bbc.svg?style=social)](https://github.com/ichochy/bbc/stargazers)
+[![License](https://img.shields.io/github/license/ichochy/bbc)](https://github.com/ichochy/bbc/blob/main/LICENSE)
 [![Live](https://img.shields.io/badge/Live-在线体验-brightgreen)](https://bbc.ichochy.com)
 
 **BBC Learning English** 在线听力播放器：课文朗读、单句点读、中英对照、多种循环模式，纯静态实现，浏览器打开即可使用。
@@ -238,4 +238,4 @@ Lightnode：[1C2G-$7.71/Month](https://mleo.site/vps)
 **作者**：iChochy  
 **Blog**：https://ichochy.com  
 **Email**：qim.dev@icloud.com  
-**GitHub**：https://github.com/iChochy/USA  
+**GitHub**：https://github.com/iChochy/BBC  
